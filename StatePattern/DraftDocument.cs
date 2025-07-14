@@ -1,11 +1,12 @@
 ﻿namespace StateDesignPattern;
 
-internal class DraftDocument : IStateDocument
+public class DraftDocument : IStateDocument
 {
     public string Name => throw new NotImplementedException();
 
     public void Approve(DocumentContext context)
     {
+        context.Approve();
     }
 
     public void Enter(DocumentContext context)
