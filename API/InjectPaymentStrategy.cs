@@ -8,6 +8,7 @@ public static class InjectPaymentStrategy
     {
         services.AddScoped<IPaymentStrategy, CreditCardPayment>();
         services.AddScoped<IPaymentStrategy, PayPalPayment>();
+        services.AddScoped<IPaymentStrategy, BKashPayment>();
         services.AddScoped<PaymentStrategyFactory>();
         services.AddScoped<PaymentService>();
         return services;
