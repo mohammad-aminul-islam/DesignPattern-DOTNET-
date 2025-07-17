@@ -6,6 +6,6 @@ public class BKashPayment : IPaymentStrategy
 
     public void Pay(decimal amount)
     {
-        Console.WriteLine($"Paid form BKash{amount}");
+        Console.WriteLine($"Paid  {amount} from {Name}");
     }
 }

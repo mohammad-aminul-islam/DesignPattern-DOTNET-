@@ -1,6 +1,6 @@
 ﻿using StrategyPattern;
 
-namespace API
+namespace API.Dtos
 {
     public class PaymentCreateDto
     {
