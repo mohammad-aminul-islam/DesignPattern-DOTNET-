@@ -17,6 +17,7 @@ public class DocumentStateFactory
 
     public IStateDocument GetStateDocument(string stateName)
     {
-
+        return _stateDocuments.FirstOrDefault(s => s.Name.Equals(stateName, StringComparison.OrdinalIgnoreCase)) 
+               ?? throw new ArgumentException($"State document with name '{stateName}' not found.");
     }
 }
